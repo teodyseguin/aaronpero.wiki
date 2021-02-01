@@ -35,3 +35,5 @@
 12. From the Hide title section, make sure True is selected (We don't necessarily need to display the Title from step 1)
 13. Select the Published checkbox.
 14. Finally click the Save button.
+
+Additionally, keep note of the newly created Node id, of this newly created page. Then go to Configuration > System > Basic site settings and from the Front page section, Default front page field, enter /node/<node id>. Click the Save configuration button.
