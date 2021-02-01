@@ -3,11 +3,11 @@
 3. The Basic page add form should open on your screen.
 4. Fill in the title.
 5. From the Components section, click the drop down and choose Add Jumbotron.
-  i. Add Pretitle.
-  ii. Add Main title.
-  iii. Add Contents.
-  iv. Upload a Background image.
-  vi. Add buttons.
+> i. Add Pretitle.
+> ii. Add Main title.
+> iii. Add Contents.
+> iv. Upload a Background image.
+> vi. Add buttons.
 6. From the Components section, click the drop down and choose Add Quote and Image.
   i. Add your Quote text.
   ii. Upload an Image.
